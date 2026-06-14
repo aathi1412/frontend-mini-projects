@@ -1,0 +1,46 @@
+body{
+    background-color: rgb(25, 25, 25);
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+.heading{
+    font-size: 30px;
+    font-weight: bold;
+}
+img{
+    height: 50px;
+    padding: 10px;
+}
+.emoji-button{
+    background-color: transparent;
+    border: 3px solid white;
+    border-radius: 50%;
+    margin: 10px;
+    height: 120px;
+    width: 120px;
+}
+.js-result{
+    font-weight: bold;
+    font-size: larger;
+}
+.reset-button, .Auto-play-button{
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+.reset-button:hover,
+.Auto-play-button:hover{
+    background: #f0f0f2;
+    background: radial-gradient(circle, rgba(240, 240, 242, 1) 0%, rgba(3, 3, 3, 1) 100%);
+    color: whitesmoke;
+}
+
+.reset-yes,
+.reset-no{
+    font-size: 15px;
+    margin-left: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
