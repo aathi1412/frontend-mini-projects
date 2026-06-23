@@ -1,0 +1,35 @@
+*{
+    font-family: Arial;
+}
+
+.to-do-div-grid,
+.todo-input-grid{
+    display: grid;
+    grid-template-columns: 180px 130px 100px;
+    column-gap: 10px;
+    row-gap: 10px;
+}
+.todo-input-grid{
+    margin-bottom: 10px;
+}
+.to-do-div-grid{
+    font-weight: bold;
+    align-items: center;
+}
+.button-delete{
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+.to-do-button{
+    background-color: green;
+    color: white;
+    border: none;
+}
+
+.to-do-date,
+.to-do-input{
+    padding: 5px 15px;
+    border: 2px solid gray;
+}
